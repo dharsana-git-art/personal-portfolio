@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2 class="logo">MyPortfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section home">
+    <h1>Hello, I'm <span>Dharsana</span></h1>
+    <p class="tagline">
+  Electronics & Communication Engineering Student
+</p>
+
+<p>
+  A motivated engineering student with a strong interest in
+  web development, embedded systems, and real-world problem solving.
+  Currently completing a Web Development Internship and building
+  projects that combine technology with practical impact.
+</p>
+
+<p>
+  I enjoy learning new tools, working on hands-on projects, and
+  continuously improving my technical and problem-solving skills.
+</p>
+
+<button onclick="scrollToSection('projects')">View My Work</button>
+<button onclick="scrollToSection('contact')">Contact Me</button>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+  I am an Electronics and Communication Engineering student with a keen
+  interest in web development and emerging technologies. During my
+  internship, I gained hands-on experience in HTML, CSS, and JavaScript
+  by building real-time projects and improving my understanding of
+  front-end development.
+</p>
+
+<p>
+  Along with web technologies, I have basic knowledge of IoT and
+  embedded systems, and I enjoy applying theoretical concepts to
+  practical applications. I believe in continuous learning and
+  actively work on improving my technical skills through projects
+  and self-learning.
+</p>
+
+<p>
+  My goal is to develop strong problem-solving abilities and build
+  impactful applications while growing as a confident and skilled
+  engineer.
+</p>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="card-container">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">IoT Basics</div>
+      <div class="card">Embedded Systems</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Career Guidance Website</h3>
+        <p>Helps students choose career paths using assessments.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Personal website showcasing skills and projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form onsubmit="return showMessage()">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Dharsana | Web Development Internship</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
